@@ -1,0 +1,12 @@
+{
+  "name": "agenteca",
+  "tool": "qwen",
+  "skills": "skills",
+  "manifests": [
+    "qwen-extension.json"
+  ],
+  "mcp": [
+    "qwen-extension.json",
+    "httpUrl"
+  ]
+}
